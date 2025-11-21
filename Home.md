@@ -1,0 +1,1 @@
+This wiki is dedicated to storing my missing memories during work.
